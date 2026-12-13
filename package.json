@@ -1,0 +1,22 @@
+{
+  "name": "mobilewright-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@mobilewright/test": "^1.0.1",
+    "mobilewright": "^1.0.1"
+  },
+  "devDependencies": {
+    "allure": "^3.34.1",
+    "allure-playwright": "^3.16.0",
+    "commandline": "^0.0.2"
+  }
+}

@@ -1,0 +1,27 @@
+
+# Dependencies
+node_modules/
+
+# Playwright reports
+playwright-report/
+mobilewright-report/
+test-results/
+
+# Allure reports
+allure-results/
+allure-report/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
