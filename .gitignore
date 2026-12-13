@@ -25,3 +25,8 @@ allure-report/
 # OS files
 .DS_Store
 Thumbs.db
+node_modules/
+allure-results/
+allure-report/
+mobilewright-report/
+test-results/
